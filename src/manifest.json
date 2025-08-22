@@ -1,0 +1,38 @@
+{
+  "manifest_version": 2,
+  "name": "BotC Librarian App",
+  "version": "0.95",
+  "description": "A Firefox plugin that monitors BotC app for game info for you to keep trak of your statistics.",
+  "author": "pacnutek",
+  "homepage_url": "https://github.com/pacnutek/BotC_FF_tracker",
+  "license": "MIT",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "browser_action": {
+    "default_icon": {
+      "16": "icons/Librarian_16x16.png",
+      "32": "icons/Librarian_48x48.png",
+      "48": "icons/Librarian_64x64.png",
+      "128": "icons/Librarian_128x128.png"
+    },
+    "default_title": "Your Plugin Tooltip",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/Librarian_16x16.png",
+    "32": "icons/Librarian_48x48.png",
+    "48": "icons/Librarian_64x64.png",
+    "128": "icons/Librarian_128x128.png"
+  }
+}

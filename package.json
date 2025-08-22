@@ -1,0 +1,17 @@
+{
+  "name": "firefox-plugin",
+  "version": "1.0.0",
+  "description": "A Firefox plugin that monitors a specific URL and interacts with local storage.",
+  "main": "src/background.js",
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "test": "echo 'No tests specified'"
+  },
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "manifest_version": 2,
+  "author": "Your Name",
+  "license": "MIT"
+}
